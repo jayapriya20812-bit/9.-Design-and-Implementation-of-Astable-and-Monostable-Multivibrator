@@ -76,22 +76,24 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1600" height="1310" alt="WhatsApp Image 2026-12-12 at 4 24 46 PM" src="https://github.com/user-attachments/assets/ead6025d-983b-400b-b334-278e56895c0b" />
-<img width="1600" height="1347" alt="WhatsApp Image 2026-12-12 at 4 24 48 PM" src="https://github.com/user-attachments/assets/ed191bb7-957e-409b-a8b6-5f7a73fff592" />
+<img width="1280" height="891" alt="WhatsApp Image 2026-12-30 at 1 46 01 PM" src="https://github.com/user-attachments/assets/de39eae9-f65b-46de-ae64-40d70d6400b2" />
+<img width="1280" height="869" alt="WhatsApp Image 2026-12-30 at 1 46 03 PM" src="https://github.com/user-attachments/assets/7445c930-4034-4124-8db5-136261ca2968" />
 
 
   **MODEL GRAPH:**
-<img width="1290" height="1044" alt="WhatsApp Image 2026-12-12 at 4 24 47 PM" src="https://github.com/user-attachments/assets/fc77658b-fba3-4450-beef-93256695851c" />
-<img width="1600" height="1568" alt="WhatsApp Image 2026-12-12 at 4 24 48 PM (1)" src="https://github.com/user-attachments/assets/84665071-1d63-4341-9d83-bb4909d90d2e" />
+<img width="1280" height="1230" alt="WhatsApp Image 2026-12-30 at 1 46 02 PM" src="https://github.com/user-attachments/assets/509e6c92-4213-452d-b51f-5a52afd06f57" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-12-30 at 1 46 03 PM (1)" src="https://github.com/user-attachments/assets/94b88e80-4ef3-4a6b-b209-c0ab83da4b22" />
 
 
   **TABULATION:**
  
-<img width="1035" height="1280" alt="WhatsApp Image 2026-12-12 at 5 14 06 PM" src="https://github.com/user-attachments/assets/a9b4578d-ef7b-4b07-b6d5-9b33f683cfb8" />
+<img width="1280" height="774" alt="WhatsApp Image 2026-12-30 at 1 46 02 PM (1)" src="https://github.com/user-attachments/assets/dafead15-0b88-4fc0-a864-6378a085678c" />
+<img width="1280" height="618" alt="WhatsApp Image 2026-12-30 at 1 46 04 PM" src="https://github.com/user-attachments/assets/23c34944-9911-48f6-b269-b4bf0b903d50" />
 
   **GRAPH:**
 
-<img width="940" height="1280" alt="WhatsApp Image 2026-12-12 at 5 34 52 PM" src="https://github.com/user-attachments/assets/e5738079-d987-4a9d-a018-88cdf630b1bf" />
+<img width="1280" height="824" alt="WhatsApp Image 2026-12-30 at 1 46 05 PM" src="https://github.com/user-attachments/assets/a8cbb1b0-1fcf-443e-a2df-d4853f077233" />
+<img width="1280" height="925" alt="WhatsApp Image 2026-12-30 at 1 46 05 PM (1)" src="https://github.com/user-attachments/assets/73146d87-93e8-4ef3-87a9-170094587320" />
 
 
 
